@@ -1,6 +1,6 @@
 ## 🎯 プロジェクト概要
 
-[シンギュラリティ・ラボの会員向けポータルサイト](https://portal-site.vercel.app)の開発プロジェクトです。
+[シンギュラリティ・ラボの会員向けポータルサイト](https://singularity-lab-portal.vercel.app)の開発プロジェクトです。
 
 ### 技術スタック
 
