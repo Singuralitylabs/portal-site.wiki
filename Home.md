@@ -16,7 +16,7 @@
 
 - [チーム開発ガイドライン](https://github.com/Singuralitylabs/team-development) - チーム開発の方針
 - [環境構築手順](https://github.com/Singuralitylabs/portal-site/blob/main/docs/setup.md) - 開発環境のセットアップ方法
-- [GitHub Copilot / Agent 運用](https://github.com/Singuralitylabs/portal-site/wiki/GitHub-Copilot-Agent運用) - Copilot/AgentとWikiの運用ルール
+- [Github Copilotガイド](https://github.com/Singuralitylabs/portal-site/wiki/Github-Copilotガイド) - 導入から設計・コード生成・レビュー実施までの手順
 
 ### 設計資料
 
