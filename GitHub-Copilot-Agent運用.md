@@ -9,11 +9,11 @@ GitHub Copilot / Agent の運用ルールを明確化し、コードレビュー
 - コード編集で必須の規約（命名、責務分離、必須チェックなど）を要約して保持する
 - Agent の役割分担（Planner / Builder / Reviewer）と実行時ルールの本体を保持する
 
-## `.github/agents.md` の役割
+## `agents.md` 廃止方針
 
-- AI向けの補助エントリ（参照先案内）として扱う
-- 実体ルールは `.github/copilot-instructions.md` を参照する
-- 人間向けの長文運用説明は Wiki 側で管理する
+- 本リポジトリでは `.github/agents.md` は廃止する
+- Agent運用ルールは `.github/copilot-instructions.md` に統合する
+- 人間向けの詳細運用説明は Wiki 側で管理する
 
 ## Wiki参照時の注意点
 
@@ -79,6 +79,7 @@ GitHub Copilot / Agent の運用ルールを明確化し、コードレビュー
 - 指示は `copilot-instructions.md` に集約し、曖昧な重複を避ける
 - Wiki を正本とし、AI実行に必須な最小ルールのみ `.github` に要約転記する
 - 「方針」「禁止事項」「レビュー観点」を明文化し、レビュー時の解釈差を減らす
+- 不要な設定ファイルは増やさず、運用ルールの実体は `copilot-instructions.md` に一本化する
 
 ## チーム開発での運用方法
 
