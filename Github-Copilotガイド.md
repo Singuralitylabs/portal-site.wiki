@@ -1,5 +1,3 @@
-# Github Copilotガイド
-
 このページは、Singularity Lab Portal プロジェクトでの **GitHub Copilot の実践的な使い方** をまとめたガイドです。
 
 ## 目次
