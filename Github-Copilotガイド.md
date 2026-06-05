@@ -29,7 +29,7 @@
 対象: app/(authenticated)/documents/page.tsx
 目的: フィルタ条件を追加
 制約: page.tsxはデータ取得のみ、表示はcomponents/Template.tsxに分離
-確認: lint / type-check / build / format:check が通ること
+確認: lint / type-check / format:check / build が通ること
 ```
 
 ## GitHub Copilotコードレビューの実施方法
@@ -46,7 +46,7 @@
 1. PR本文に「目的・非対象・変更範囲」を明記する
 2. Copilotレビュー結果を確認する（P0/P1を最優先）
 3. 指摘を `Issue / Impact / Suggested Fix` で整理する
-4. 修正後に `npm run lint` → `npm run type-check` → `npm run build` → `npm run format:check` を実行する
+4. 修正後に `npm run lint` → `npm run type-check` → `npm run format:check` → `npm run build` を実行する
 5. 人手レビューで最終判断する
 
 `npm run format:check` で整形差分が検出された場合は、`npm run format` を実行して整形を適用し、整形差分を含めてコミットする。
@@ -103,7 +103,7 @@ Issue目的: カレンダー一覧にフィルタを追加
 ```text
 documentsの実装パターンを参考に、applications一覧へ検索条件を追加してください。
 変更範囲はapp/(authenticated)/applications配下に限定。
-UI変更は最小限。最後にlint/type-check/build/format:check結果を報告してください。
+UI変更は最小限。最後にlint/type-check/format:check/build結果を報告してください。
 ```
 
 ## チーム運用ルール
