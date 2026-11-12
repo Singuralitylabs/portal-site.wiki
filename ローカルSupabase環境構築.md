@@ -26,6 +26,8 @@ npx supabase start
 npm run db:migrate:docker
 ```
 
+リポジトリの `supabase/migrations/` 配下の SQL を、`scripts/apply-local-migrations.cjs` に定義された順番でローカルの DB コンテナに適用する（クラウドの Supabase には接続しない）。マイグレーションファイルを別途ダウンロードする必要はない。
+
 最後に「55 件のマイグレーションを適用しました。」のように表示されれば成功（件数はマイグレーションの追加に応じて増える）。
 
 > **新しいマイグレーションファイルを追加したとき**
